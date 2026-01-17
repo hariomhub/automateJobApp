@@ -81,6 +81,7 @@ export default function ProfilePage() {
         const res = await fetch("/api/profile/upload-resume", {
             method: "POST",
             body: fd,
+            headers: { "Accept": "application/json" },
         });
 
         const data = await res.json();

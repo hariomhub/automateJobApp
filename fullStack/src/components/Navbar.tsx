@@ -20,6 +20,8 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-6 text-sm">
           <Link href="/">Home</Link>
           <Link href="/#features">Features</Link>
+          <Link href="/profile">Profile</Link>
+          <Link href="/credentials">Manage credentials</Link>
           <Link href="/about">About</Link>
           <Link href="/contact">Contact</Link>
 
@@ -50,6 +52,8 @@ export default function Navbar() {
         <div className="md:hidden flex flex-col gap-4 mt-4 text-sm border-t border-gray-800 pt-4">
           <Link href="/" onClick={() => setOpen(false)}>Home</Link>
           <Link href="/#features" onClick={() => setOpen(false)}>Features</Link>
+          <Link href="/profile" onClick={() => setOpen(false)}>Profile</Link>
+          <Link href="/credentials" onClick={() => setOpen(false)}>Manage credentials</Link>
           <Link href="/about" onClick={() => setOpen(false)}>About</Link>
           <Link href="/contact" onClick={() => setOpen(false)}>Contact</Link>
 
